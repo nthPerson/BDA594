@@ -22,3 +22,4 @@ def variance(nums):
     for x in nums:
         s += (x - avg) * (x - avg)
     return s / len(nums)  # same empty-list edge case
+
