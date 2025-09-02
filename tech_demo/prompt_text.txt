@@ -1,0 +1,15 @@
+##### Chat Ask #####
+
+Can you tell me why the is_palindrome function is sensitive to case and spaces?
+
+##### Chat Agent #####
+
+@workspace What can you tell me about the files in my workspace?
+
+@vscode What can you help me with in my IDE?
+
+##### Copilot CLI #####
+
+gh copilot explain "ls -l"
+
+gh copilot suggest "How can I create a list of files named file_#, where the # is replaced by a range of numbers from 1 to 10?"
